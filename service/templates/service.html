@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+    <h1 class="text-center">OUR SERVICES</h1>
+<hr>
+
+    {% for s in sec %}
+
+
+       <div class="mx-auto w-50 bg-success text-center text-white p-3 my-3 border border-warning rounded">
+           <h2>{{s.sec_name}}</h2>
+           <p>{{s.sec_desc}}</p>
+       </div>
+    {% endfor %}
+<hr>
+<h1 class="text-center"><a href="staff">AVAILABLE STAFFS</a></h1>
+<hr>
+
+{% endblock %}

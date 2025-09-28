@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="text-center">MAKE AN APPOINTMENT</h2>
+<hr>
+<div class="container w-50 text-center my-5">
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+<button type="submit">submit</button>
+</form>
+    </div>
+{% endblock %}
